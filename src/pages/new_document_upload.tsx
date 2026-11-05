@@ -318,6 +318,36 @@ export default function NewDocumentUpload() {
         isRequired: true,
         file: null
       },
+      {
+        key: "letter_approving_paid_leave",
+        label: "වැටුප් සහිත නිවාඩු අනුමත වූ ලිපිය",
+        isRequired: false,
+        file: null
+      },
+      {
+        key: "letter_stating_that_the_warm_clothing_allowance_has_not_been_received_for_5_years",
+        label: "උණුසුම් ඇදුම් දීමනාව වසර 5ක්  තුළ ලබා නොමැති බවට වන ලිපිය",
+        isRequired: true,
+        file: null
+      },
+      {
+        key: "call_up_letter_for_training",
+        label: "පුහුණුව සදහා කැදවීම් ලිපිය",
+        isRequired: false,
+        file: null
+      },
+      {
+        key: "letter_stating_that_the_casual_allowance_is_not_received_from_the_granting_institution",
+        label: "අනියම් දීමනාව ප්‍රදායක ආයතනයෙන් නොලැබෙන බවට වන ලිපිය",
+        isRequired: true,
+        file: null
+      },
+      {
+        key: "if_there_are_other_documents",
+        label: "වෙනත් ලේඛන ඇත්නම්",
+        isRequired: false,
+        file: null
+      },
     ],
   };
 

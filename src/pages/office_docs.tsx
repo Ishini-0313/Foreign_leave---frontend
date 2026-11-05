@@ -19,7 +19,7 @@ function ChevronRight() {
 }
 
 export default function OfficeDocs() {
-  const {id} = useParams();
+  const {application_no} = useParams();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [user, setUser] = useState<any>(null);
   const { applicationData, setApplicationData, isEditMode, existingDocs} = useApplication();
@@ -294,6 +294,9 @@ export default function OfficeDocs() {
         file: null
       },
     ],
+
+    warm_cloths_offer : [],
+    additional_offer : []
   };
 
   const documents: DocumentItem[] =  leaveCategory && documentsByCategory[leaveCategory]
@@ -378,7 +381,7 @@ export default function OfficeDocs() {
 
         toast.success("Documents are already saved.");
 
-        navigate(`/application/${id}`);
+        navigate(`/application/${application_no}`);
 
         return;
     }
@@ -407,7 +410,7 @@ export default function OfficeDocs() {
         const token = localStorage.getItem("token");
 
         const response = await axios.post(
-            `${API_URL}/applications/${id}/office-documents`,
+            `${API_URL}/applications/${application_no }/office-documents`,
             formData,
             {
                 headers: {
@@ -420,7 +423,7 @@ export default function OfficeDocs() {
         toast.success(response.data.message || "Documents saved successfully.");
 
         // Navigate back to application review
-        navigate(`/application/${id}`);
+        navigate(`/application/${application_no }`);
     } catch (error: any) {
         console.error(
             "Document upload error:",
@@ -598,7 +601,7 @@ export default function OfficeDocs() {
 
                 {/*  Buttons */}
                 <div className="flex justify-end mt-8 gap-4">
-                    <button className="px-6 py-3 border rounded-lg" onClick={()=>navigate(`/application/${id}`)}>
+                    <button className="px-6 py-3 border rounded-lg" onClick={()=>navigate(`/application/${application_no }`)}>
                         Back
                     </button>
 

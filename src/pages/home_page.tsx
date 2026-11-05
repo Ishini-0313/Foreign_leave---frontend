@@ -674,7 +674,7 @@ const Home = () => {
               </h3>
 
               <p className="mt-2 text-sm leading-7 text-slate-600">
-                (+94) 091 4119011
+                (+94) 91 4944012
                 <br />
                 Please contact the relevant office
               </p>

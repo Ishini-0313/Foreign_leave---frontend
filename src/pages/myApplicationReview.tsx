@@ -189,7 +189,7 @@ export default function MyApplicationReview() {
                             <div className="flex gap-2 items-center" 
                                 >
                                 <FileUser/>
-                                <p>Form 16</p>
+                                <p>16 පරිශිෂ්ඨය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -205,7 +205,7 @@ export default function MyApplicationReview() {
                             }}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Form 126</p>
+                                <p>126 අයදුම්පත්‍රය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -229,7 +229,7 @@ export default function MyApplicationReview() {
                             <div className="flex gap-2 items-center" 
                                 >
                                 <FileUser/>
-                                <p>Form 16</p>
+                                <p>16 පරිශිෂ්ඨය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -245,7 +245,7 @@ export default function MyApplicationReview() {
                             }}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Form 126</p>
+                                <p>126 අයදුම්පත්‍රය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -255,7 +255,7 @@ export default function MyApplicationReview() {
                             onClick={()=> navigate(`/application/${application_no}/additional-offer`)}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Additional Offer Form</p>
+                                <p>අනියම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -279,7 +279,7 @@ export default function MyApplicationReview() {
                             <div className="flex gap-2 items-center" 
                                 >
                                 <FileUser/>
-                                <p>Form 16</p>
+                                <p>16 පරිශිෂ්ඨය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -295,7 +295,7 @@ export default function MyApplicationReview() {
                             }}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Form 126</p>
+                                <p>126 අයදුම්පත්‍රය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -305,7 +305,7 @@ export default function MyApplicationReview() {
                             onClick={()=> navigate(`/application/${application_no}/additional-offer`)}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Additional Offer Form</p>
+                                <p>අනියම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -315,7 +315,7 @@ export default function MyApplicationReview() {
                             onClick={()=>navigate(`/application/${application_no}/warmcloth-offer`)}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Warm Cloths Offer Form</p>
+                                <p>උණුසුම් ඇදුම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -332,7 +332,7 @@ export default function MyApplicationReview() {
                         >
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Additional Offer Form</p>
+                                <p>අනියම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -348,7 +348,7 @@ export default function MyApplicationReview() {
                             }}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Warm Cloths Offer Form</p>
+                                <p>උණුසුම් ඇදුම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -360,7 +360,7 @@ export default function MyApplicationReview() {
             <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]" onClick={()=>navigate(`/application/${application_no}/documents`)}>
                 <div className="flex gap-2 items-center">
                     <FileStack/>
-                    <p>Uploaded Documents</p>
+                    <p>උඩුගත කරන ලද ලේඛන (අයදුම්කරු විසින්)</p>
                 </div>
                 <ChevronsRight/>
             </div>
@@ -369,7 +369,7 @@ export default function MyApplicationReview() {
             <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]" onClick={()=>navigate(`/application/${application_no}/tracking`)}>
                 <div className="flex gap-2 items-center">
                     <TrendingUp/>
-                    <p>Application Tracking</p>
+                    <p>ඔබගේ අයදුම්පත කොතැනද?</p>
                 </div>
                 <ChevronsRight/>
             </div>

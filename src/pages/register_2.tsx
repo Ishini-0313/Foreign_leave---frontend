@@ -22,7 +22,7 @@ export default function Register_2() {
   useEffect(()=>{
     const fetchOffice = async()=>{
       try{
-        const response = await axios.get('http://127.0.0.1:8000/api/office');
+        const response = await axios.get(`${API_URL}/offices`);
         setOffices(response.data);
       }catch(error){
         console.error(error);
@@ -35,7 +35,7 @@ export default function Register_2() {
   useEffect(()=>{
     const fetchDesignation = async()=>{
       try{
-        const response = await axios.get('http://127.0.0.1:8000/api/designations');
+        const response = await axios.get(`${API_URL}/designations`);
         setDesignations(response.data);
       }catch(error){
         console.error(error);

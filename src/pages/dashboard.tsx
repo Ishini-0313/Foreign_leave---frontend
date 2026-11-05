@@ -350,7 +350,7 @@ export default function Dashboard() {
                           </td>
                           <td className="px-4 py-6 text-right">
                             <button className="px-4 py-2 rounded-sm bg-[#002046] text-white font-bold text-xs leading-4 hover:bg-[#001530] transition-colors"
-                              onClick={()=> navigate(`/application/${app.id}`)}>
+                              onClick={()=> navigate(`/application/${app.application_no}`)}>
                               Review
                             </button>
                           </td>

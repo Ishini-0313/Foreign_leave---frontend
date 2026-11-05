@@ -128,7 +128,7 @@ export default function ApplicationReview() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   // Particulars of Available Leave form will be filled only by subject officer(current assinged)
-  const canFillOfficeForm = user && applicationData && user.id === applicationData.application.current_assigned_user_id && user.office.id === applicationData.application.institute_id && role === "Subject Officer";
+  const canFillOfficeForm = user && applicationData && user.id === applicationData.application.current_assigned_user_id && user.office.id === applicationData.application.office.id && role === "Subject Officer";
 
   useEffect(()=>{
     console.log("canFillOfficeForm : " + canFillOfficeForm);
@@ -204,7 +204,7 @@ export default function ApplicationReview() {
                             <div className="flex gap-2 items-center" 
                                 >
                                 <FileUser/>
-                                <p>Form 16</p>
+                                <p>16 පරිශිෂ්ඨය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -220,7 +220,7 @@ export default function ApplicationReview() {
                             }}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Form 126</p>
+                                <p>126 අයදුම්පත්‍රය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -244,7 +244,7 @@ export default function ApplicationReview() {
                             <div className="flex gap-2 items-center" 
                                 >
                                 <FileUser/>
-                                <p>Form 16</p>
+                                <p>16 පරිශිෂ්ඨය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -260,7 +260,7 @@ export default function ApplicationReview() {
                             }}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Form 126</p>
+                                <p>126 අයදුම්පත්‍රය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -270,7 +270,7 @@ export default function ApplicationReview() {
                             onClick={()=> navigate(`/application/${id}/additional-offer`)}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Additional Offer Form</p>
+                                <p>අනියම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -294,7 +294,7 @@ export default function ApplicationReview() {
                             <div className="flex gap-2 items-center" 
                                 >
                                 <FileUser/>
-                                <p>Form 16</p>
+                                <p>16 පරිශිෂ්ඨය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -310,7 +310,7 @@ export default function ApplicationReview() {
                             }}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Form 126</p>
+                                <p>126 අයදුම්පත්‍රය</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -320,7 +320,7 @@ export default function ApplicationReview() {
                             onClick={()=> navigate(`/application/${id}/additional-offer`)}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Additional Offer Form</p>
+                                <p>අනියම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -330,7 +330,7 @@ export default function ApplicationReview() {
                             onClick={()=>navigate(`/application/${id}/warmcloth-offer`)}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Warm Cloths Offer Form</p>
+                                <p>උණුසුම් ඇදුම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -347,7 +347,7 @@ export default function ApplicationReview() {
                         >
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Additional Offer Form</p>
+                                <p>අනියම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -363,7 +363,7 @@ export default function ApplicationReview() {
                             }}>
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Warm Cloths Offer Form</p>
+                                <p>උණුසුම් ඇදුම් දීමනාව</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -375,7 +375,7 @@ export default function ApplicationReview() {
             <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]" onClick={()=>navigate(`/application/${id}/documents`)}>
                 <div className="flex gap-2 items-center">
                     <FileStack/>
-                    <p>Uploaded Documents</p>
+                    <p>උඩුගත කරන ලද ලේඛන (අයදුම්කරු විසින්)</p>
                 </div>
                 <ChevronsRight/>
             </div>
@@ -387,14 +387,14 @@ export default function ApplicationReview() {
                   <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]" onClick={()=>navigate(`/application/${id}/office-form`)}>
                     <div className="flex gap-2 items-center">
                         <ClipboardPenLine/>
-                        <p>Particulars of Available Leave</p>
+                        <p>ඉතිරි නිවාඩු පිළිබද විස්තරය</p>
                     </div>
                     <ChevronsRight/>
                   </div>
                   <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]" onClick={()=>navigate(`/application/${id}/office-documents`)}>
                     <div className="flex gap-2 items-center">
                         <FolderUp/>
-                        <p>Upload Supporting Documents</p>
+                        <p>අවශ්‍ය ලේඛන උඩුගත කරන්න</p>
                     </div>
                     <ChevronsRight/>
                   </div>
@@ -407,7 +407,7 @@ export default function ApplicationReview() {
             <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]" onClick={()=>navigate(`/application/${id}/tracking`)}>
                 <div className="flex gap-2 items-center">
                     <TrendingUp/>
-                    <p>Application Tracking</p>
+                    <p>අයදුම්පත කොතැනද?</p>
                 </div>
                 <ChevronsRight/>
             </div>
@@ -416,7 +416,7 @@ export default function ApplicationReview() {
             <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]" onClick={()=>navigate(`/application/${id}/add-comment`)}>
                 <div className="flex gap-2 items-center">
                     <MessageSquareMore/>
-                    <p>Add Comment</p>
+                    <p>ඉදිරියට</p>
                 </div>
                 <ChevronsRight/>
             </div>

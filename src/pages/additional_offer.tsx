@@ -471,6 +471,12 @@ export default function AdditionalOffer() {
                     </div>
                   </div>
                 </div>
+
+                <div className="col-span-1 sm:col-span-2 flex flex-col gap-2">
+                  <label className="text-[#44474E] text-sm font-semibold leading-6">
+                    13. අනියම් දීමනාවට අදාලව කිසිදු දීමනාවක් ප්‍රදායක ආයතනය විසින් නොගෙවනු ලබන බවත් එසේ ලැබෙන්නේ නම් මෙම දීමනාව රජයට ප්‍රතිපූරණය කිරීමේ වගකීමට බැදෙන බව මෙයින් තහවුරු කරමි.
+                  </label>
+                </div>
               </div>
             </FormCard>
 

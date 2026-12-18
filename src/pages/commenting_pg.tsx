@@ -226,75 +226,40 @@ export default function ApplicationReview() {
   const handleApprove = async () => {
 
     try {
-
       if (!isChiefSecretary) {
-
-        toast.error(
-          "Only Chief Secretary can complete."
-        );
-
+        toast.error("Only Chief Secretary can complete.");
         return;
-
       }
-
 
       if (!approval) {
-
-        toast.error(
-          "Please select Approved or Not Approved."
-        );
-
+        toast.error("Please select Approved or Not Approved.");
         return;
-
       }
-
 
       if (!signature) {
-
-        toast.error(
-          "Please upload your signature."
-        );
-
+        toast.error("Please upload your signature.");
         return;
-
       }
 
-
-      const token =
-        localStorage.getItem("token");
-
+      const token = localStorage.getItem("token");
 
       const formData = new FormData();
 
-      formData.append(
-        "remarks",
-        remarks
-      );
+      formData.append("remarks",remarks);
 
-      formData.append(
-        "approval",
-        approval
-      );
+      formData.append("approval",approval);
 
-      formData.append(
-        "signature",
-        signature
-      );
-
+      formData.append("signature",signature);
 
       const response = await axios.post(
-
         `${API_URL}/applications/${id}/approve`,
-
         formData,
-
         {
           headers: {
             Authorization:
               `Bearer ${token}`
           }
         }
-
       );
 
 

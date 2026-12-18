@@ -50,6 +50,9 @@ import Home from './pages/home_page.tsx';
 import MyOfferReview from './pages/myOfferReview.tsx';
 import OfferTracking from './pages/offer_tracking.tsx';
 import OfferDocuments from './pages/offer_documents.tsx';
+import OffersCategory from './pages/offers_category.tsx';
+import AdditionalOfferReview_offer from './pages/AdditionalOfferReview_offer.tsx';
+import WarmClothsOfferReview_offer from './pages/warmclothOfferreview_offer.tsx';
 
 
 function App() {
@@ -96,6 +99,7 @@ function App() {
       <Route path="/new-application" element={<Leave_category/>}></Route>
       <Route path='/personal-leave-category' element={<Personal_leave_category/>}></Route>
       <Route path='/official-leave-category'element={<OfficialLeaveCategory/>}></Route>
+      <Route path='/offers-category' element={<OffersCategory/>}></Route>
       <Route path='/options' element={<Options/>}></Route>
       <Route path="/form/edit/:id" element={<Form/>}></Route>
       <Route path='/form2/edit/:id' element={<Form2/>}></Route>
@@ -108,7 +112,9 @@ function App() {
       <Route path='/application/:id/form-126' element={<Form_126/>}></Route>
       <Route path='/application/:id/form-16' element={<Form_16/>}></Route>
       <Route path='/application/:id/additional-offer' element={<AdditionalOfferReview/>}></Route>
+      <Route path='/offer/:id/additional-offer' element={<AdditionalOfferReview_offer/>}></Route>
       <Route path='/application/:id/warmcloth-offer' element={<WarmClothsOfferReview/>}></Route>
+      <Route path='/offer/:id/warmcloth-offer' element={<WarmClothsOfferReview_offer/>}></Route>
       <Route path='/application/:application_no/tracking' element={<ApplicationTracking/>}></Route>
       <Route path='/offer/:application_no/tracking' element={<OfferTracking/>}></Route>
       

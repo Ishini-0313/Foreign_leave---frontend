@@ -166,142 +166,13 @@ export default function MyOfferReview() {
 
           {/* Form sections */}
           <div className="flex flex-col gap-8 p-8">
-
             {
-                (applicationData?.application?.leave_category == "leave_without_offers" ||
-                applicationData?.application?.leave_category == "short_trip" ||
-                applicationData?.application?.leave_category == "study" ||
-                applicationData?.application?.leave_category == "employment" ||
-                applicationData?.application?.leave_category == "study_and_employment" ||
-                applicationData?.application?.leave_category == "spouse") && (
+                (applicationData?.application?.leave_category == "warm_cloths_and_additional_offer_only") && (
                     <>
-                        {/* form 16 */}
-                        <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                        onClick={()=>{
-                            if(applicationData?.application.status === "Approved"){
-                                navigate(`/application/${application_no}/completed-form-16`)
-                            }else{
-                                navigate(`/application/${application_no}/form-16`);
-                            }
-                            }
-                        }>
-                            <div className="flex gap-2 items-center" 
-                                >
-                                <FileUser/>
-                                <p>Form 16</p>
-                            </div>
-                            <ChevronsRight/>
-                        </div>
-            
-                        {/* form 126 */}
-                        <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                            onClick={()=>{
-                                if(applicationData?.application.status === "Approved"){
-                                    navigate(`/application/${application_no}/completed-form-126`)
-                                }else{
-                                    navigate(`/application/${application_no}/form-126`);
-                                }
-                            }}>
-                            <div className="flex gap-2 items-center">
-                                <FileUser/>
-                                <p>Form 126</p>
-                            </div>
-                            <ChevronsRight/>
-                        </div>
-                    </>
-                )
-            }
-
-            {
-                (applicationData?.application?.leave_category == "leave_with_additional_offer") && (
-                    <>
-                        {/* form 16 */}
-                        <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                        onClick={()=>{
-                            if(applicationData?.application.status === "Approved"){
-                                navigate(`/application/${application_no}/completed-form-16`)
-                            }else{
-                                navigate(`/application/${application_no}/form-16`);
-                            }
-                            }
-                        }>
-                            <div className="flex gap-2 items-center" 
-                                >
-                                <FileUser/>
-                                <p>Form 16</p>
-                            </div>
-                            <ChevronsRight/>
-                        </div>
-            
-                        {/* form 126 */}
-                        <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                            onClick={()=>{
-                                if(applicationData?.application.status === "Approved"){
-                                    navigate(`/application/${application_no}/completed-form-126`)
-                                }else{
-                                    navigate(`/application/${application_no}/form-126`);
-                                }
-                            }}>
-                            <div className="flex gap-2 items-center">
-                                <FileUser/>
-                                <p>Form 126</p>
-                            </div>
-                            <ChevronsRight/>
-                        </div>
-
                         {/* Additional Offer Form */}
                         <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                            onClick={()=> navigate(`/application/${application_no}/additional-offer`)}>
-                            <div className="flex gap-2 items-center">
-                                <FileUser/>
-                                <p>Additional Offer Form</p>
-                            </div>
-                            <ChevronsRight/>
-                        </div>
-                    </>
-                )
-            }
-
-            {
-                (applicationData?.application?.leave_category == "leave_with_warm_cloths_and_additional_offer") && (
-                    <>
-                        {/* form 16 */}
-                        <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                        onClick={()=>{
-                            if(applicationData?.application.status === "Approved"){
-                                navigate(`/application/${application_no}/completed-form-16`)
-                            }else{
-                                navigate(`/application/${application_no}/form-16`);
-                            }
-                            }
-                        }>
-                            <div className="flex gap-2 items-center" 
-                                >
-                                <FileUser/>
-                                <p>Form 16</p>
-                            </div>
-                            <ChevronsRight/>
-                        </div>
-            
-                        {/* form 126 */}
-                        <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                            onClick={()=>{
-                                if(applicationData?.application.status === "Approved"){
-                                    navigate(`/application/${application_no}/completed-form-126`)
-                                }else{
-                                    navigate(`/application/${application_no}/form-126`);
-                                }
-                            }}>
-                            <div className="flex gap-2 items-center">
-                                <FileUser/>
-                                <p>Form 126</p>
-                            </div>
-                            <ChevronsRight/>
-                        </div>
-
-                        {/* Additional Offer Form */}
-                        <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                            onClick={()=> navigate(`/application/${application_no}/additional-offer`)}>
+                            onClick={()=> navigate(`/offer/${application_no}/additional-offer`)}
+                        >
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
                                 <p>Additional Offer Form</p>
@@ -311,10 +182,11 @@ export default function MyOfferReview() {
 
                         {/* Warm Cloths Offer Form */}
                         <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                            onClick={()=>navigate(`/application/${application_no}/warmcloth-offer`)}>
+                            onClick={()=> navigate(`/offer/${application_no}/warmcloth-offer`)}
+                        >
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
-                                <p>Warm Cloths Offer Form</p>
+                                <p>Warmcloth Offer Form</p>
                             </div>
                             <ChevronsRight/>
                         </div>
@@ -323,11 +195,11 @@ export default function MyOfferReview() {
             }
 
             {
-                (applicationData?.application?.leave_category == "warm_cloths_and_additional_offer_only") && (
+                (applicationData?.application?.leave_category == "additional_offer") && (
                     <>
                         {/* Additional Offer Form */}
                         <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
-                            onClick={()=> navigate(`/application/${application_no}/additional-offer`)}
+                            onClick={()=> navigate(`/offer/${application_no}/additional-offer`)}
                         >
                             <div className="flex gap-2 items-center">
                                 <FileUser/>
@@ -335,7 +207,13 @@ export default function MyOfferReview() {
                             </div>
                             <ChevronsRight/>
                         </div>
+                    </>
+                )
+            }
 
+            {
+                (applicationData?.application?.leave_category == "warm_cloths_offer") && (
+                    <>
                         {/* Warm Cloths Offer Form */}
                         <div className="flex justify-between bg-white p-8 rounded-lg shadow-sm hover:scale-102 text-[#002046]"
                             onClick={()=>{

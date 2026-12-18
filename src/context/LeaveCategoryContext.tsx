@@ -10,11 +10,11 @@ type LeaveCategory =
     | "spouse"
     | "leave_without_offers"
     | "leave_with_additional_offer"
+    | "leave_with_warm_cloths_offer"
     | "leave_with_warm_cloths_and_additional_offer"
     | "warm_cloths_and_additional_offer_only"
     | "warm_cloths_offer"
-    | "additional_offer"
-    | null;
+    | "additional_offer";
 
 interface LeaveCategoryContextType {
     natureOfTrip: NatureOfTrip;

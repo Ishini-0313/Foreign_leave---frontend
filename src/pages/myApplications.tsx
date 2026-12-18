@@ -18,7 +18,7 @@ export default function MyApplications() {
 
   useEffect(()=>{
     setNatureOfTrip(null);
-    setLeaveCategory(null);
+    //setLeaveCategory(null);
     const storedUser = localStorage.getItem("user");
     if(!storedUser){
       navigate("/");
@@ -92,12 +92,12 @@ export default function MyApplications() {
             {/* Welcome Section */}
             <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
               <div>
-                {/* <h2 className="text-[#002046] font-semibold text-2xl md:text-[32px] leading-10 tracking-[-0.32px]">
+                <h2 className="text-[#002046] font-semibold text-2xl md:text-[32px] leading-10 tracking-[-0.32px]">
                   My Applications
-                </h2> */}
-                {/* <p className="text-[#44474E] text-base leading-6 mt-1">
+                </h2>
+                <p className="text-[#44474E] text-base leading-6 mt-1">
                   Reviewing leave applications for the Southern Provincial Council.
-                </p> */}
+                </p>
               </div>
             </div>
 
@@ -123,9 +123,6 @@ export default function MyApplications() {
                       <th className="px-4 py-[23.5px] text-left text-[#44474E] font-bold text-xs uppercase tracking-wide whitespace-nowrap">
                         Application Number
                       </th>
-                      {/* <th className="px-4 py-[23.5px] text-left text-[#44474E] font-bold text-xs uppercase tracking-wide whitespace-nowrap">
-                        Applicant Name
-                      </th> */}
                       <th className="px-4 py-[23.5px] text-left text-[#44474E] font-bold text-xs uppercase tracking-wide">
                         Office
                       </th>
@@ -158,14 +155,9 @@ export default function MyApplications() {
                               {app.application_no}
                             </span>
                           </td>
-                          {/* <td className="px-4 py-7">
-                            <span className="text-[#1A1B1E] font-medium text-base leading-6">
-                              {app.name}
-                            </span>
-                          </td> */}
                           <td className="px-4 py-7">
                             <span className="text-[#44474E] font-normal text-base leading-6">
-                              {app.institute?.name}
+                              {app.office?.name}
                             </span>
                           </td>
                           <td className="px-4 py-7">
@@ -180,6 +172,12 @@ export default function MyApplications() {
                               }
                               {app.leave_category == "warm_cloths_and_additional_offer_only" && 
                                 <span className="text-[#44474E] font-normal text-base leading-6">අනියම් දීමනාව සහ උණුසුම් දීමනාව ඉල්ලීම</span>
+                              }
+                              {app.leave_category == "additional_offer" && 
+                                <span className="text-[#44474E] font-normal text-base leading-6">අනියම් දීමනාව ඉල්ලීම</span>
+                              }
+                              {app.leave_category == "warm_cloths_offer" && 
+                                <span className="text-[#44474E] font-normal text-base leading-6">උණුසුම් දීමනාව ඉල්ලීම</span>
                               }
 
                               {app.leave_category == "short_trip" && 
@@ -231,7 +229,13 @@ export default function MyApplications() {
                           </td>
                           <td className="px-4 py-6 text-right">
                             <button className="px-4 py-2 rounded-sm   font-bold text-xs leading-4 hover:bg-green-100 transition-colors"
-                              onClick={()=> navigate(app.leave_category === 'warm_cloths_and_additional_offer_only' ?`/my-offer/${app.application_no}` : `/my-application/${app.application_no}`)}>
+                              onClick={
+                                () => {
+                                  const offerCategories = ['warm_cloths_and_additional_offer_only','additional_offer','warm_cloths_offer'];
+                                  const isOfferCategory = offerCategories.includes(app.leave_category);
+                                  navigate(isOfferCategory ? `/my-offer/${app.application_no}` : `/my-application/${app.application_no}`);
+                                }
+                              }>
                               <Eye className="text-gray-600 hover:text-green-600"/>
                             </button>
                           </td>

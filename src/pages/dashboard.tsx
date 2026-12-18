@@ -17,10 +17,6 @@ export default function Dashboard() {
 
   const itemsPerPage = 5;
 
-  useEffect(() => {
-    console.log("User details", user);
-  }, [user]);
-
   useEffect(()=>{
     loadMyQueue();
   },[]);
@@ -28,18 +24,27 @@ export default function Dashboard() {
   const loadMyQueue = async ()=>{
     try{
       const token = localStorage.getItem("token");
+      const [applicationResponse, offerResponse] = await Promise.all([
+        axios.get(`${API_URL}/officer/pending-applications`,{
+          headers:{
+            Authorization: `Bearer ${token}`,
+          }
+        }),
+        axios.get(`${API_URL}/officer/pending-offers`,{
+          headers:{
+            Authorization: `Bearer ${token}`,
+          }
+        })
+      ]);
 
-      const response = await axios.get(`${API_URL}/officer/pending-applications`,{
-        headers:{
-          Authorization: `Bearer ${token}`,
-        }
-      });
+      const applications = applicationResponse.data;
+      const offers = offerResponse.data;
 
-      const data = await response.data;
-
-      console.log(data);
-
-      setApplications(data);
+      //combine both arrays
+      setApplications([
+        ...applications,
+        ...offers
+      ]);
 
     }catch(error){
       console.error(error);

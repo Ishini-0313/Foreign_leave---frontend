@@ -35,7 +35,7 @@ export default function OfficialLeaveCategory() {
         },
         {
             id: "warm_cloths_and_additional_offer_only",
-            name: "උණුසුම් ඇදුම් සහ අනියම් දීමනාව",
+            name: "උණුසුම් ඇදුම් සහ/හෝ අනියම් දීමනාව",
         },
     ];
     
@@ -165,7 +165,7 @@ export default function OfficialLeaveCategory() {
                                         onClick={() => {
                                         setNatureOfTrip("official");
                                         setLeaveCategory(category.id);
-                                        navigate("/options");
+                                        navigate(category.id == "warm_cloths_and_additional_offer_only"? "/offers-category":"/options");
                                         }}
                                     >
                 

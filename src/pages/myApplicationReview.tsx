@@ -96,7 +96,7 @@ export default function MyApplicationReview() {
 
                 const pdfBlob = new Blob(
                     [response.data],
-                    { type: "application/pdf" }
+                    { type: "application/docx" }
                 );
 
                 const url = URL.createObjectURL(pdfBlob);

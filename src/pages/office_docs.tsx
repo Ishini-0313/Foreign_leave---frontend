@@ -215,7 +215,7 @@ export default function OfficeDocs() {
       {
         key: "southern_absorption",
         label: "දකුණු පළාතට අන්තර්ග්‍රහණය වී තිබීම",
-        isRequired: true,
+        isRequired: false,
         file: null
       },
       {
@@ -227,6 +227,12 @@ export default function OfficeDocs() {
       {
         key: "agreement",
         label: "ගිවිසුම",
+        isRequired: false,
+        file: null
+      },
+      {
+        key: "duty_cover_letter",
+        label: "රාජකාරි ආවරණ ලිපිය",
         isRequired: false,
         file: null
       },
@@ -236,7 +242,7 @@ export default function OfficeDocs() {
       {
         key: "southern_absorption",
         label: "දකුණු පළාතට අන්තර්ග්‍රහණය වී තිබීම",
-        isRequired: true,
+        isRequired: false,
         file: null
       },
       {
@@ -248,6 +254,39 @@ export default function OfficeDocs() {
       {
         key: "agreement",
         label: "ගිවිසුම",
+        isRequired: false,
+        file: null
+      },
+      {
+        key: "duty_cover_letter",
+        label: "රාජකාරි ආවරණ ලිපිය",
+        isRequired: false,
+        file: null
+      },
+    ],
+
+    leave_with_warm_cloths_offer:[
+      {
+        key: "southern_absorption",
+        label: "දකුණු පළාතට අන්තර්ග්‍රහණය වී තිබීම",
+        isRequired: false,
+        file: null
+      },
+      {
+        key: "disciplinary_clearance",
+        label: "විනය පරීක්ෂණ හා විගණන විමසුම් නොමැති බවට සහතිකය",
+        isRequired: true,
+        file: null
+      },
+      {
+        key: "agreement",
+        label: "ගිවිසුම",
+        isRequired: false,
+        file: null
+      },
+      {
+        key: "duty_cover_letter",
+        label: "රාජකාරි ආවරණ ලිපිය",
         isRequired: false,
         file: null
       },
@@ -257,7 +296,7 @@ export default function OfficeDocs() {
       {
         key: "southern_absorption",
         label: "දකුණු පළාතට අන්තර්ග්‍රහණය වී තිබීම",
-        isRequired: true,
+        isRequired: false,
         file: null
       },
       {
@@ -272,29 +311,15 @@ export default function OfficeDocs() {
         isRequired: false,
         file: null
       },
-    ],
-
-    warm_cloths_and_additional_offer_only: [
       {
-        key: "southern_absorption",
-        label: "දකුණු පළාතට අන්තර්ග්‍රහණය වී තිබීම",
-        isRequired: true,
-        file: null
-      },
-      {
-        key: "disciplinary_clearance",
-        label: "විනය පරීක්ෂණ හා විගණන විමසුම් නොමැති බවට සහතිකය",
-        isRequired: true,
-        file: null
-      },
-      {
-        key: "agreement",
-        label: "ගිවිසුම",
+        key: "duty_cover_letter",
+        label: "රාජකාරි ආවරණ ලිපිය",
         isRequired: false,
         file: null
       },
     ],
 
+    warm_cloths_and_additional_offer_only: [],
     warm_cloths_offer : [],
     additional_offer : []
   };
